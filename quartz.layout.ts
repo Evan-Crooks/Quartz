@@ -23,7 +23,7 @@ export const defaultContentPageLayout: PageLayout = {
       component: Component.Breadcrumbs(),
       condition: (page) => page.fileData.slug !== "index",
     }),
-    Component.ArticleTitle(),
+    // Component.ArticleTitle(), //article title at top of page commented out to define in article
     Component.ContentMeta(),
     Component.TagList(),
 

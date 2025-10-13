@@ -1,11 +1,11 @@
 ---
-{"publish":true,"created":"2025-10-12T16:39:16.318-04:00","modified":"2025-10-12T17:53:59.150-04:00","cssclasses":""}
+{"publish":true,"created":"2025-10-12T16:39:16.318-04:00","modified":"2025-10-13T15:08:31.910-04:00","cssclasses":""}
 ---
 
 # Crafting a Magic Item
-These are the (tentative) Rules for Crafting a [[Rules/Terms#Magic Item\|Magic Item]]. There are 3 phases to Crafting a magic Item. [[Rules/Crafting/Crafting a Magic Item#Obtaining Resources]], [[Rules/Crafting/Crafting a Magic Item#Planning]], and [[Rules/Crafting/Crafting a Magic Item#Assembly]]. 
+These are the (tentative) Rules for Crafting a [[Rules/Terms#Magic Item\|Magic Item]]. There are 3 phases to Crafting a magic Item: [[Rules/Crafting/Crafting a Magic Item#Obtaining Resources]], [[Rules/Crafting/Crafting a Magic Item#Planning]], and [[Rules/Crafting/Crafting a Magic Item#Assembly]]. Each phase may be carried out by the same person or different people.
 
-| Item Rarity | Rarity Level | Time*    | Cost       |
+| Item Rarity | Rarity Level | Time     | Cost       |
 | ----------- | ------------ | -------- | ---------- |
 | Common      | 1            | 5 days   | 50 GP      |
 | Uncommon    | 2            | 10 days  | 200 GP     |
@@ -16,7 +16,7 @@ These are the (tentative) Rules for Crafting a [[Rules/Terms#Magic Item\|Magic I
 The first step in crafting a magic item is obtaining the necessary materials. Items may be crafted with or without a [[Rules/Crafting/Monster Essence]], but using one significantly improves the process. The DM will decide what checks need to be made in order to harvest resources if possible. They will also determine whether you know if all the materials are obtainable at all.
 **Additionaly:** 
 - If you plan prior to collecting resources, you receive a discount on materials equal to the potency of the of the plan.
-- Using a [[Rules/Crafting/Monster Essence]] reduces cost and crafting time by **50%**.  
+- Using a [[Rules/Crafting/Monster Essence]] reduces cost and crafting time by **50%**. (rounded up.)  
 
 ---
 
@@ -31,3 +31,22 @@ An Assembly Plan can be made prior to the **start** of the [[Rules/Crafting/Craf
 ---
 
 ## Assembly
+The Assembly process represents the intricate and delicate art of forging a magical item, where raw materials are transformed into something far greater than the sum of their parts. Whether it involves melting ores into pliable metals, binding enchanted threads into arcane fabrics, or enchanting objects with magical properties, this stage is the heart of any crafting endeavor. It is a time of meticulous effort, requiring precision, focus, and patience.
+
+During Assembly, the crafter must make a series of daily checks, with each successful check contributing to the completion of the item. The total number of checks required is determined by the formula *15 × Time*, where *Time* is a value found in the table above, adjusted by any modifiers from the essence of the materials used or the thoroughness of planning. The type of item being created will determine the specific check required, as outlined in the table below.
+
+- [[Rules/Crafting/Monster Essence]] reduces crafting time by 50% (rounded up)
+- [[Rules/Crafting/Crafting a Magic Item#Assembly Plan]] reduces crafting time by a % equal to the potency of the plan.
+	- multiple time reductions stack multiplicatively not additively for example, crafting an rare magic item with [[Rules/Crafting/Monster Essence]] and a 10% effective plan the total time taken would be $50 * 0.5 * (1-0.10) = 22.5$ rounded to 23 days. 
+
+|Item Category|Required Tool|
+|---|---|
+|Armor|[Leatherworker’s Tools](https://www.dndbeyond.com/equipment/425-leatherworkers-tools), [Smith’s Tools](https://www.dndbeyond.com/equipment/438-smiths-tools), or [Weaver’s Tools](https://www.dndbeyond.com/equipment/443-weavers-tools) depending on the kind of armor as noted in the tools’ descriptions|
+|Potion|[Alchemist’s Supplies](https://www.dndbeyond.com/equipment/397-alchemists-supplies) or [Herbalism Kit](https://www.dndbeyond.com/equipment/460-herbalism-kit)|
+|Ring|[Jeweler’s Tools](https://www.dndbeyond.com/equipment/423-jewelers-tools)|
+|Rod|[Woodcarver’s Tools](https://www.dndbeyond.com/equipment/445-woodcarvers-tools)|
+|Scroll|[Calligrapher’s Supplies](https://www.dndbeyond.com/equipment/404-calligraphers-supplies)|
+|Staff|[Woodcarver’s Tools](https://www.dndbeyond.com/equipment/445-woodcarvers-tools)|
+|Wand|[Woodcarver’s Tools](https://www.dndbeyond.com/equipment/445-woodcarvers-tools)|
+|Weapon|[Leatherworker’s Tools](https://www.dndbeyond.com/equipment/425-leatherworkers-tools), [Smith’s Tools](https://www.dndbeyond.com/equipment/438-smiths-tools), or [Woodcarver’s Tools](https://www.dndbeyond.com/equipment/445-woodcarvers-tools) depending on the kind of weapon as noted in the tools’ descriptions|
+|Wondrous Item|[Tinker’s Tools](https://www.dndbeyond.com/equipment/441-tinkers-tools) or the tool required to make the nonmagical item on which the magic item is based|

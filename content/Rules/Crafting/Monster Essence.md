@@ -1,12 +1,12 @@
 ---
-{"publish":true,"created":"2025-10-11T22:06:29.016-04:00","modified":"2025-10-12T17:54:02.702-04:00","cssclasses":""}
+{"publish":true,"created":"2025-10-11T22:06:29.016-04:00","modified":"2025-10-13T14:48:50.692-04:00","cssclasses":""}
 ---
 
 # Monster Essence
 Monster Essence is a broad term for any material that embodies the essence of a monster. for example a Poisonous Snakes Essence would likely be it's poison sack or it's fangs or both. Typically only exceptionally powerful or unique monsters will have [[Rules/Crafting/Monster Essence]], your run of the mill goblin is unlikely to have any.
 
 ## Studying A Creature
-While a creature is a alive you may take a study action to analyze ==living== monster by making a DC `5 + (creature's CR)` Intelligence (Investigation). The [[Rules/Terms#DC\|DC]] of this check may change based on several factors including but not limited to the table below. In addition you may attempt this check multiple times during combat (limited to one check out of combat) each successive check will receive a -1 [[Rules/Terms#DC\|DC]] as you learn more about the creature.
+While a creature is a alive you may take a study action to analyze **living** monster by making a DC `5 + (creature's CR)` Intelligence (Investigation). The [[Rules/Terms#DC\|DC]] of this check may change based on several factors including but not limited to the table below. In addition you may attempt this check multiple times during combat (limited to one check out of combat) each successive check will receive a -1 [[Rules/Terms#DC\|DC]] as you learn more about the creature.
 
 | Condition / Exposure                      | DC Modifier | Notes                                                               |
 | ----------------------------------------- | ----------- | ------------------------------------------------------------------- |

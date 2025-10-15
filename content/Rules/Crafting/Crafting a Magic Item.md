@@ -1,5 +1,5 @@
 ---
-{"publish":true,"created":"2025-10-12T16:39:16.318-04:00","modified":"2025-10-13T15:08:31.910-04:00","cssclasses":""}
+{"publish":true,"created":"2025-10-13T15:08:30.000-04:00","modified":"2025-10-14T18:44:06.543-04:00","cssclasses":""}
 ---
 
 # Crafting a Magic Item
@@ -50,3 +50,6 @@ During Assembly, the crafter must make a series of daily checks, with each succe
 |Wand|[Woodcarver’s Tools](https://www.dndbeyond.com/equipment/445-woodcarvers-tools)|
 |Weapon|[Leatherworker’s Tools](https://www.dndbeyond.com/equipment/425-leatherworkers-tools), [Smith’s Tools](https://www.dndbeyond.com/equipment/438-smiths-tools), or [Woodcarver’s Tools](https://www.dndbeyond.com/equipment/445-woodcarvers-tools) depending on the kind of weapon as noted in the tools’ descriptions|
 |Wondrous Item|[Tinker’s Tools](https://www.dndbeyond.com/equipment/441-tinkers-tools) or the tool required to make the nonmagical item on which the magic item is based|
+
+---
+essence inspired by [Mystic Arts](https://www.youtube.com/@Dadi-MysticArts)

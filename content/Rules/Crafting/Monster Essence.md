@@ -1,5 +1,5 @@
 ---
-{"publish":true,"created":"2025-10-11T22:06:29.016-04:00","modified":"2025-10-13T14:48:50.692-04:00","cssclasses":""}
+{"publish":true,"created":"2025-10-13T14:48:50.000-04:00","modified":"2025-10-13T14:48:50.000-04:00","cssclasses":""}
 ---
 
 # Monster Essence

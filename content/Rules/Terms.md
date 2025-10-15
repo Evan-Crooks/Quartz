@@ -1,5 +1,5 @@
 ---
-{"publish":true,"created":"2025-10-11T22:39:40.335-04:00","modified":"2025-10-12T17:54:05.795-04:00","cssclasses":""}
+{"publish":true,"created":"2025-10-12T17:54:04.000-04:00","modified":"2025-10-14T23:01:55.773-04:00","cssclasses":""}
 ---
 
 # List of Terms
@@ -9,15 +9,15 @@ This page is simply a list of terms that may or may not need to be defined
 #### D\#
 D# is short hand for dice with # sides. there are seven main dice and using them is straightforward except for D10 and D%. D10s have 1-10 with 10 represented by 0. D% are the same except they have an extra 0 on the end. You can simulate rolling a D100 by rolling them together with the D% as the 10s digit and D10 as the 1s digit this time 0 representing 0, not 10. except in the case of rolling 00 0 on each respective die which represents 100 not 0.
 
-| D notation | \#number of sides |
-| ---------- | ----------------- |
-| D20        | 20                |
-| D12        | 12                |
-| D10        | 10                |
-| D8         | 8                 |
-| D6         | 6                 |
-| D4         | 4                 |
-| D%         | 10                |
+| D notation | number of sides |
+| ---------- | --------------- |
+| D20        | 20              |
+| D12        | 12              |
+| D10        | 10              |
+| D8         | 8               |
+| D6         | 6               |
+| D4         | 4               |
+| D%         | 10              |
 
 #### D20 Test 
 D20 Tests encompass the three main d20 rolls of the game: [[Rules/Terms#Ability Check\|Ability Checks]], [[Rules/Terms#Attack Roll\|Attack Rolls]], [[Rules/Terms#Saving Throw\|Saving Throw]]. If something in the game affects D20 Tests, it affects all three of these rolls. The DM determines whether a D20 Test is warranted in a given circumstance.

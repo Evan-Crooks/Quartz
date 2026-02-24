@@ -21,11 +21,15 @@ The first step in crafting a magic item is obtaining the necessary materials. It
 ---
 
 ## Planning
-Planning may take place any time in the process before assembly. there are 2 types of plans. Each plan takes a number of days equal to the rarity level of the intended magic item. (common = 1, uncommon =2, etc.) Each day of the plan you will make an Intelligence(DM's choice) check and add it to a total. At the end of the planning time divide the total by the rarity of the intended item the result is the potency of the plan. 
+Planning may take place any time in the process before assembly. there are 2 types of plans. Each plan takes up to a number of days equal to the rarity level of the intended magic item. (common = 1, uncommon =2, etc.) You may end planning early but not exceed the limit. Each day of the plan you will make an Intelligence(DM's choice) check and add it to a total. At the end of the planning time divide the total by the rarity of the intended item the result is the potency of the plan. 
 
 #### Material Plan
+The Material planning process is a period of research into what materials might be necessary to complete a magic item. This may be going to a library and researching local flora or fauna. Talking to locals about magical beast sightings recently. Going to local shops to see what basic resources are available to you. Or any other research you might do to see what materials you might need or have access to.
+
 A material plan can be put together prior to [[Rules/Crafting/Crafting a Magic Item#Obtaining Resources]] is complete. Creating a material plan involves researching materials, monsters and enchantments in order to determine exactly what and how much resources you need granting a reduction in the total cost of materials. 
 #### Assembly Plan
+The Assembly Planning process is where you sit down and draw up some steps, blueprints and recipes for your design. This may be done all at a desk or. talking to experts in the field to get a good idea of how you want to make the thing.
+
 An Assembly Plan can be made prior to the **start** of the [[Rules/Crafting/Crafting a Magic Item#Assembly]] process. An assembly plan is a blueprint to work off of during the assembly phase granting a reduction in Crafting time.
 
 ---
@@ -43,7 +47,7 @@ The type of item being created determines the specific check required, as outlin
 
 - [[Rules/Crafting/Monster Essence]] reduces crafting time by 50% (rounded up)
 - [[Rules/Crafting/Crafting a Magic Item#Assembly Plan]] reduces crafting time by a % equal to the potency of the plan.
-	- multiple time reductions stack multiplicatively not additively for example, crafting an rare magic item with [[Rules/Crafting/Monster Essence]] and a 10% effective plan the total time taken would be $50 * 0.5 * (1-0.10) = 22.5$ rounded to 23 days. 
+	- multiple time reductions stack multiplicatively not additively for example, crafting a rare magic item with [[Rules/Crafting/Monster Essence]] and a 10% effective plan the total time taken would be $50 * 0.5 * (1-0.10) = 22.5$ rounded to 23 days. 
 
 |Item Category|Required Tool|
 |---|---|

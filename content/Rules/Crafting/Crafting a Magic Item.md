@@ -1,5 +1,5 @@
 ---
-{"publish":true,"created":"2025-10-13T15:08:30.000-04:00","modified":"2025-10-14T18:44:06.543-04:00","cssclasses":""}
+{"publish":true,"title":"Crafting a Magic Item","description":"Creating a magic item.","created":"2025-10-12","modified":"2025-10-12","tags":["Crafting"],"cssclasses":""}
 ---
 
 # Crafting a Magic Item
@@ -33,7 +33,13 @@ An Assembly Plan can be made prior to the **start** of the [[Rules/Crafting/Craf
 ## Assembly
 The Assembly process represents the intricate and delicate art of forging a magical item, where raw materials are transformed into something far greater than the sum of their parts. Whether it involves melting ores into pliable metals, binding enchanted threads into arcane fabrics, or enchanting objects with magical properties, this stage is the heart of any crafting endeavor. It is a time of meticulous effort, requiring precision, focus, and patience.
 
-During Assembly, the crafter must make a series of daily checks, with each successful check contributing to the completion of the item. The total number of checks required is determined by the formula *15 × Time*, where *Time* is a value found in the table above, adjusted by any modifiers from the essence of the materials used or the thoroughness of planning. The type of item being created will determine the specific check required, as outlined in the table below.
+During Assembly, the crafter must make a series of daily checks, recording the **numerical result** of each check. Rather than counting successes, the crafter keeps a running total of all check results. Once this cumulative total reaches or exceeds the required threshold, the item is complete.
+
+The required threshold is determined by the formula **15 × Time**, where _Time_ is the value found in the table above, adjusted by any modifiers from the essence of the materials used or the thoroughness of planning.
+
+For example, if _Time_ is 5, the required total is **75**. The crafter continues making daily checks and adding each result to the cumulative total until 75 or higher is reached.
+
+The type of item being created determines the specific check required, as outlined in the table below.
 
 - [[Rules/Crafting/Monster Essence]] reduces crafting time by 50% (rounded up)
 - [[Rules/Crafting/Crafting a Magic Item#Assembly Plan]] reduces crafting time by a % equal to the potency of the plan.
